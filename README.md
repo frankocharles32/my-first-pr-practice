@@ -1,6 +1,6 @@
 # my-first-pr-practice
 
-This is a small practice repo for shiping my first pull request with Claude.
+This is a small practice repo for shipping my first pull request with Claude.
 
 ## What this is
 
